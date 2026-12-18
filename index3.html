@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Лисак Поліна">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анімація</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .button {
+            background: lightslategrey;
+            border-radius: 2px;
+            display: inline-block;
+            color: white;
+            cursor: pointer;
+            font-size: 0.75rem;
+            font-weight: 300;
+            letter-spacing: 0.2em;
+            padding: 1em 2em 1.1em;
+            position: relative;
+            text-decoration: none;
+            text-transform: uppercase;
+            vertical-align: top;
+            margin-top: 70px;
+            margin-right: 25px;
+        }
+        .anim1 {
+            animation: bouncing 0.5s cubic-bezier(.1, .25, .1, 1) 0s infinite alternate both;
+        }
+        .anim2 {
+            background: steelblue;
+            animation: pulseAnim 1.2s ease-in-out infinite alternate;
+        }
+        .anim3 {
+            background: seagreen;
+            animation: swingAnim 1s ease-in-out infinite alternate;
+        }
+        @keyframes bouncing {
+            0% { bottom: 0; box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); }
+            100% { bottom: 50px; box-shadow: 0 50px 50px rgba(0, 0, 0, 0.1); }
+        }
+        @keyframes pulseAnim {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.15); background: darkslateblue; }
+        }
+        @keyframes swingAnim {
+            0% { transform: rotate(-6deg); }
+            100% { transform: rotate(6deg); }
+        }
+    </style>
+</head>
+<body>
+    <p><a href="index.html">&larr; Завдання 1</a> | <a href="index2.html">Завдання 2</a> | <a href="index4.html">Завдання 4 (3D-текст)</a> | <a href="index5.html">Завдання 5</a></p>
+
+    <div>
+        <a class="button anim1" href="#">Стрибок</a>
+        <a class="button anim2" href="#">Пульсація</a>
+        <a class="button anim3" href="#">Похитування</a>
+    </div>
+
+    <hr>
+    <p style="font-size: 10pt; text-align: center;">Лисак Поліна КН-24</p>
+</body>
+</html>

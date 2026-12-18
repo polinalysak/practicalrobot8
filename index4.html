@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Лисак Поліна">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D-анімація</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #stage {
+            margin: 1em auto;
+            padding: 20px;
+            -webkit-perspective: 1200px;
+            perspective: 1200px;
+        }
+        #spinner {
+            -webkit-animation-name: spinner;
+            -webkit-animation-timing-function: linear;
+            -webkit-animation-iteration-count: infinite;
+            -webkit-animation-duration: 6s;
+            animation-name: spinner;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-duration: 6s;
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+            padding: 15px;
+            font-size: 22px;
+        }
+        #spinner:hover {
+            -webkit-animation-play-state: paused;
+            animation-play-state: paused;
+        }
+        @keyframes spinner {
+            from {
+                transform: rotateY(0deg);
+            }
+            to {
+                transform: rotateY(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <p><a href="index.html">&larr; Завдання 1</a> | <a href="index2.html">Завдання 2</a> | <a href="index3.html">Завдання 3</a> | <a href="index5.html">Завдання 5 (3D-карусель)</a></p>
+
+    <div id="stage" style="background: rgba(0,0,0,0.5);">
+        <p id="spinner" style="background: rgba(0,0,0,0.5); text-align: center; color: #fff;">АНІМАЦІЯ З ОБЕРТАННЯМ</p>
+    </div>
+
+    <hr>
+    <p style="font-size: 10pt; text-align: center;">Лисак Поліна КН-24</p>
+</body>
+</html>

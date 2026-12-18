@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Лисак Поліна">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Переходи</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            margin: 20px;
+        }
+        .button1 {
+            margin: 25px;
+            width: 170px;
+            height: 60px;
+            display: inline-block;
+            background: linear-gradient(to top, #BA3909, #4F1D18);
+            border-radius: 15px;
+            border: 3px solid #8C0909;
+            box-shadow: 5px 5px 10px 1px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            font-size: 20px;
+            color: #f8f7f7;
+            line-height: 60px;
+            text-shadow: 0px 1px black;
+            cursor: pointer;
+        }
+        .tr1 {
+            transition: all 0.5s ease 0s;
+        }
+        .tr2 {
+            transition: all 2s ease 0s;
+        }
+        .tr3 {
+            transition: transform 1s ease-in-out, background 1s linear;
+        }
+        .tr4 {
+            transition: all 1.5s ease-out 0.3s;
+        }
+
+        .button1:hover {
+            border: 3px solid #914B4B;
+            color: #000000;
+            text-shadow: 0px 2px #ccc;
+            box-shadow: 2px 2px 10px 1px rgba(0, 0, 0, 0.5);
+            transform: scale(1.1);
+        }
+        .tr3:hover {
+            background: linear-gradient(to top, #2e8b57, #1b4d3e);
+            color: #ffffff;
+            transform: rotate(5deg);
+        }
+        .tr4:hover {
+            border-radius: 30px;
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body>
+    <p><a href="index.html">&larr; Завдання 1 (Трансформація)</a> | <a href="index3.html">Завдання 3 (Анімація)</a> | <a href="index4.html">Завдання 4</a> | <a href="index5.html">Завдання 5</a></p>
+
+    <p><b>transition</b> — плавні переходи між станами</p>
+    <div>
+        <div class="button1 tr1">Перехід 0.5s</div>
+        <div class="button1 tr2">Перехід 2s</div>
+        <div class="button1 tr3">Колір + поворот</div>
+        <div class="button1 tr4">Затримка 0.3s</div>
+    </div>
+
+    <hr>
+    <p style="font-size: 10pt; text-align: center;">Лисак Поліна КН-24</p>
+</body>
+</html>

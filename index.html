@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Лисак Поліна">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трансформація</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            margin: 20px;
+        }
+        .btn {
+            margin: 25px;
+            width: 150px;
+            height: 60px;
+            display: inline-block;
+            background: linear-gradient(to top, #BA3909, #4F1D18);
+            border-radius: 15px;
+            border: 3px solid #8C0909;
+            box-shadow: 5px 5px 10px 1px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            font-size: 25px;
+            color: #f8f7f7;
+            line-height: 60px;
+            text-shadow: 0px 1px black;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        /* Рядок 1: scale */
+        .s1:hover { transform: scale(0.7); }
+        .s2:hover { transform: scale(1.2); }
+        .s3:hover { transform: scaleX(1.3); }
+        .s4:hover { transform: scaleY(0.75); }
+
+        /* Рядок 2: translate */
+        .t1:hover { transform: translateX(20px); }
+        .t2:hover { transform: translateY(-20px); }
+        .t3:hover { transform: translate(-20px, 20px); }
+        .t4:hover { transform: translate(15px, -15px); }
+
+        /* Рядок 3: rotate */
+        .r1:hover { transform: rotate(15deg); }
+        .r2:hover { transform: rotate(-30deg); }
+        .r3:hover { transform: rotate(90deg); }
+        .r4:hover { transform: rotate(180deg); }
+
+        /* Рядок 4: skew */
+        .k1:hover { transform: skewX(20deg); }
+        .k2:hover { transform: skewY(-20deg); }
+        .k3:hover { transform: skew(-15deg, 15deg); }
+        .k4:hover { transform: skewX(-25deg); }
+
+        /* Рядок 5: transform-origin */
+        .o1 { transform-origin: top left; }
+        .o1:hover { transform: rotate(25deg); }
+        .o2 { transform-origin: bottom right; }
+        .o2:hover { transform: rotate(-25deg); }
+        .o3 { transform-origin: 0% 50%; }
+        .o3:hover { transform: scale(1.2); }
+        .o4 { transform-origin: 100% 0%; }
+        .o4:hover { transform: skewY(15deg); }
+    </style>
+</head>
+<body>
+    <p><a href="index2.html">Завдання 2 (Переходи)</a> | <a href="index3.html">Завдання 3 (Анімація)</a> | <a href="index4.html">Завдання 4 (3D-текст)</a> | <a href="index5.html">Завдання 5 (3D-карусель)</a></p>
+
+    <p><b>scale</b> — збільшує або зменшує елемент</p>
+    <div>
+        <div class="btn s1">Кнопка 1</div>
+        <div class="btn s2">Кнопка 2</div>
+        <div class="btn s3">Кнопка 3</div>
+        <div class="btn s4">Кнопка 4</div>
+    </div>
+
+    <p><b>translate</b> — переміщує елемент по осях X та Y</p>
+    <div>
+        <div class="btn t1">Кнопка 1</div>
+        <div class="btn t2">Кнопка 2</div>
+        <div class="btn t3">Кнопка 3</div>
+        <div class="btn t4">Кнопка 4</div>
+    </div>
+
+    <p><b>rotate</b> — обертає елемент на заданий кут</p>
+    <div>
+        <div class="btn r1">Кнопка 1</div>
+        <div class="btn r2">Кнопка 2</div>
+        <div class="btn r3">Кнопка 3</div>
+        <div class="btn r4">Кнопка 4</div>
+    </div>
+
+    <p><b>skew</b> — деформує сторони елемента</p>
+    <div>
+        <div class="btn k1">Кнопка 1</div>
+        <div class="btn k2">Кнопка 2</div>
+        <div class="btn k3">Кнопка 3</div>
+        <div class="btn k4">Кнопка 4</div>
+    </div>
+
+    <p><b>transform-origin</b> — змінює точку початку трансформації</p>
+    <div>
+        <div class="btn o1">Кнопка 1</div>
+        <div class="btn o2">Кнопка 2</div>
+        <div class="btn o3">Кнопка 3</div>
+        <div class="btn o4">Кнопка 4</div>
+    </div>
+
+    <hr>
+    <p style="font-size: 10pt; text-align: center;">Лисак Поліна КН-24</p>
+</body>
+</html>
